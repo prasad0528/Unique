@@ -31,10 +31,11 @@
           <button class="menu-close" type="button">Close</button>
         </div>
         <a href="index.html" aria-current="page">Home</a>
+        <a href="services.html">Services</a>
         <a href="seasons.html">Seasons</a>
         <a href="work.html">Our Work</a>
         <a href="about.html">About</a>
-        <a href="contact.html" class="btn btn-nav">Contact Us →</a>
+        <a href="consultation.html" class="btn btn-nav">Consultation →</a>
       </nav>
     </div>
   </header>
@@ -76,8 +77,19 @@
       </div>
     </section>
 
-    <!-- 4. Occasions -->
-    <section class="section section-light" aria-labelledby="occasions-heading">
+    <!-- 4. Services -->
+    <section class="section section-light" aria-labelledby="services-heading">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-heading">Design support for every room.</h2>
+        <p class="section-intro">From a focused consultation to complete home interiors, each service is shaped around how you live — calm, practical, and finely finished.</p>
+        <div class="card-grid" id="home-services-grid"></div>
+        <p class="section-link"><a href="services.html">View all services</a></p>
+      </div>
+    </section>
+
+    <!-- 5. Seasons -->
+    <section class="section section-white" aria-labelledby="occasions-heading">
       <div class="wrap">
         <p class="eyebrow">Seasons</p>
         <h2 id="occasions-heading">Seasons Worth Celebrating</h2>
@@ -108,7 +120,7 @@
       </div>
     </section>
 
-    <!-- 5. Selected Work -->
+    <!-- 6. Selected Work -->
     <section class="section section-warm" aria-labelledby="work-heading">
       <div class="wrap">
         <p class="eyebrow">Selected work</p>
@@ -132,7 +144,7 @@
       </div>
     </section>
 
-    <!-- 6. How It Works -->
+    <!-- 7. How It Works -->
     <section class="section section-navy" id="how-it-works" aria-labelledby="process-heading">
       <div class="wrap">
         <p class="eyebrow">How it works</p>
@@ -162,7 +174,7 @@
       </div>
     </section>
 
-    <!-- 7. Why Choose Unique Home Edit -->
+    <!-- 8. Why Choose Unique Home Edit -->
     <section class="section section-ice" aria-labelledby="why-heading">
       <div class="wrap">
         <p class="eyebrow">Trust</p>
@@ -184,12 +196,12 @@
       </div>
     </section>
 
-    <!-- 8. Closing call to action -->
+    <!-- 9. Closing call to action -->
     <section class="cta" aria-labelledby="cta-heading">
       <div class="wrap">
         <h2 id="cta-heading">You bring the occasion. We transform the space.</h2>
-        <p>Tell us the date, the room, and what you are celebrating.</p>
-        <a class="btn btn-light" href="contact.html">Send an enquiry</a>
+        <p>Tell us about your home, the rooms that need attention, and the feeling you want to create.</p>
+        <a class="btn btn-light" href="consultation.html">Book a consultation</a>
       </div>
     </section>
   </main>
@@ -205,10 +217,12 @@
         <p class="footer-heading">Visit</p>
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="seasons.html">Seasons</a></li>
           <li><a href="work.html">Our Work</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="consultation.html">Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -218,12 +232,31 @@
           <li class="contact-email"><a href="mailto:uniquehomeedit@gmail.com">uniquehomeedit@gmail.com</a></li>
           <li class="contact-place">Hitech City, Hyderabad</li>
         </ul>
-        <a class="btn" href="contact.html">Send an enquiry</a>
+        <a class="btn" href="consultation.html">Book a consultation</a>
       </div>
     </div>
     <div class="wrap footer-base">© 2026 Unique Home Edit</div>
   </footer>
 
+  <script src="js/services-data.js"></script>
+  <script src="js/services-ui.js"></script>
   <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var grid = document.getElementById("home-services-grid");
+      if (!grid || !window.UHE || !UHE.services) {
+        return;
+      }
+      var featured = UHE.services.slice(0, 6);
+      grid.innerHTML = featured.map(function (service) {
+        return (
+          '<a class="occasion-card" href="service.html?id=' + encodeURIComponent(service.id) + '">' +
+          "<h3>" + service.shortTitle + "</h3>" +
+          "<p>" + service.summary + "</p>" +
+          "</a>"
+        );
+      }).join("");
+    })();
+  </script>
 </body>
 </html>

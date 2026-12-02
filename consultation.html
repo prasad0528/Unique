@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultation — Unique Home Edit</title>
+  <meta name="description" content="Request an interior design consultation with Unique Home Edit. Share your property, rooms, budget, and preferred style.">
+  <meta name="theme-color" content="#541C45">
+  <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="site-logo-link" aria-label="Unique Home Edit home">
+        <img src="images/brand/uhe-logo-transparent.png" alt="Unique Home Edit" class="site-logo">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="sr-only">Open menu</span>
+        <span class="menu-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-menu" class="site-nav" aria-label="Primary">
+        <div class="menu-head">
+          <span class="menu-label">Menu</span>
+          <button class="menu-close" type="button">Close</button>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="seasons.html">Seasons</a>
+        <a href="work.html">Our Work</a>
+        <a href="about.html">About</a>
+        <a href="consultation.html" class="btn btn-nav" aria-current="page">Consultation →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Consultation</p>
+        <h1>Begin with a conversation about your home.</h1>
+        <p class="lede">Share a few details about the property, rooms, and atmosphere you want. We will review your enquiry and recommend the right next step.</p>
+      </div>
+    </section>
+
+    <section class="section section-white tight">
+      <div class="wrap contact-layout">
+        <aside class="consultation-aside">
+          <p class="eyebrow">Studio</p>
+          <h2>What happens next</h2>
+          <p class="contact-note">This enquiry helps us understand scope before we meet. Required fields are marked. Optional fields can wait until we speak.</p>
+          <ol class="aside-steps">
+            <li>You send a clear brief through this form.</li>
+            <li>We review fit, timeline, and recommended service.</li>
+            <li>We confirm a consultation type that suits you.</li>
+          </ol>
+          <ul class="contact-placeholders">
+            <li class="contact-phone"><a href="tel:+919676572260">+91 96765 72260</a></li>
+            <li class="contact-email"><a href="mailto:uniquehomeedit@gmail.com">uniquehomeedit@gmail.com</a></li>
+            <li class="contact-place">Hitech City, Hyderabad</li>
+          </ul>
+          <p class="section-link"><a href="services.html">Browse all services</a></p>
+        </aside>
+
+        <form id="consultation-form" class="form-card consultation-form" novalidate data-form="consultation">
+          <div class="form-service-banner" data-form-ui>
+            <p class="form-help" id="form-integration-note">
+              Form validation runs in the browser. Submission is handled by a separate service module.
+              <strong>No backend is connected yet</strong>, so validated enquiries are not sent automatically.
+            </p>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+              <p id="name-error" class="field-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="email-error">
+              <p id="email-error" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-required="true" inputmode="tel" aria-describedby="phone-error">
+              <p id="phone-error" class="field-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="property-type">Property type <span class="req" aria-hidden="true">*</span></label>
+              <select id="property-type" name="property-type" required aria-required="true" aria-describedby="property-type-error">
+                <option value="">Select property type</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Independent house</option>
+                <option>Townhouse</option>
+                <option>Office / commercial</option>
+                <option>Other</option>
+              </select>
+              <p id="property-type-error" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="room-type">Room type <span class="req" aria-hidden="true">*</span></label>
+              <select id="room-type" name="room-type" required aria-required="true" aria-describedby="room-type-error">
+                <option value="">Select room type</option>
+                <option>Living room</option>
+                <option>Bedroom</option>
+                <option>Kitchen</option>
+                <option>Dining</option>
+                <option>Multiple rooms</option>
+                <option>Complete home</option>
+                <option>Other</option>
+              </select>
+              <p id="room-type-error" class="field-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="project-location">Project location <span class="req" aria-hidden="true">*</span></label>
+              <input id="project-location" name="project-location" type="text" autocomplete="address-level2" required aria-required="true" placeholder="City or neighbourhood" aria-describedby="project-location-error">
+              <p id="project-location-error" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="budget-range">Budget range <span class="req" aria-hidden="true">*</span></label>
+              <select id="budget-range" name="budget-range" required aria-required="true" aria-describedby="budget-range-error">
+                <option value="">Select a range</option>
+                <option>Under ₹1 lakh</option>
+                <option>₹1–3 lakh</option>
+                <option>₹3–7 lakh</option>
+                <option>₹7–15 lakh</option>
+                <option>₹15 lakh+</option>
+                <option>Prefer to discuss</option>
+              </select>
+              <p id="budget-range-error" class="field-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="preferred-style">Preferred style <span class="req" aria-hidden="true">*</span></label>
+              <select id="preferred-style" name="preferred-style" required aria-required="true" aria-describedby="preferred-style-error">
+                <option value="">Select a style</option>
+                <option>Modern contemporary</option>
+                <option>Minimal</option>
+                <option>Warm classic</option>
+                <option>Japandi / soft modern</option>
+                <option>Eclectic</option>
+                <option>Traditional Indian</option>
+                <option>Not sure yet</option>
+              </select>
+              <p id="preferred-style-error" class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="consultation-type">Preferred consultation type <span class="req" aria-hidden="true">*</span></label>
+            <select id="consultation-type" name="consultation-type" required aria-required="true" aria-describedby="consultation-type-error">
+              <option value="">Select consultation type</option>
+              <option>In-home visit</option>
+              <option>Studio / showroom meeting</option>
+              <option>Video call</option>
+              <option>Phone call</option>
+            </select>
+            <p id="consultation-type-error" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="service-interest">Service of interest</label>
+            <select id="service-interest" name="service-interest" aria-describedby="service-interest-hint">
+              <option value="">Select a service (optional)</option>
+              <option value="interior-design-consultation">Interior Design Consultation</option>
+              <option value="complete-home-interior-design">Complete Home Interior Design</option>
+              <option value="living-room-design">Living Room Design</option>
+              <option value="bedroom-design">Bedroom Design</option>
+              <option value="kitchen-design">Kitchen Design</option>
+              <option value="home-styling">Home Styling</option>
+              <option value="room-makeover">Room Makeover</option>
+              <option value="space-planning">Space Planning</option>
+              <option value="color-consultation">Color Consultation</option>
+              <option value="decor-consultation">Decor Consultation</option>
+            </select>
+            <p id="service-interest-hint" class="field-hint">Pre-filled when you arrive from a service page.</p>
+          </div>
+
+          <div class="field">
+            <label for="project-description">Project description <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="project-description" name="project-description" required aria-required="true" rows="5" placeholder="Tell us about the rooms, timeline, and the feeling you want the home to have." aria-describedby="project-description-error"></textarea>
+            <p id="project-description-error" class="field-error" role="alert"></p>
+          </div>
+
+          <button class="btn" type="submit" data-submit-label>Send consultation enquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Unique Home Edit</p>
+        <p>Interior design and home styling with quiet confidence.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Visit</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="seasons.html">Seasons</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="consultation.html">Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Enquire</p>
+        <ul class="contact-placeholders">
+          <li class="contact-phone"><a href="tel:+919676572260">+91 96765 72260</a></li>
+          <li class="contact-email"><a href="mailto:uniquehomeedit@gmail.com">uniquehomeedit@gmail.com</a></li>
+          <li class="contact-place">Hitech City, Hyderabad</li>
+        </ul>
+        <a class="btn" href="consultation.html">Book a consultation</a>
+      </div>
+    </div>
+    <div class="wrap footer-base">© 2026 Unique Home Edit</div>
+  </footer>
+
+  <script src="js/submission-service.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

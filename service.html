@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service — Unique Home Edit</title>
+  <meta name="description" content="Explore Unique Home Edit interior design services for homes in Hyderabad.">
+  <meta name="theme-color" content="#541C45">
+  <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="site-logo-link" aria-label="Unique Home Edit home">
+        <img src="images/brand/uhe-logo-transparent.png" alt="Unique Home Edit" class="site-logo">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="sr-only">Open menu</span>
+        <span class="menu-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-menu" class="site-nav" aria-label="Primary">
+        <div class="menu-head">
+          <span class="menu-label">Menu</span>
+          <button class="menu-close" type="button">Close</button>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="seasons.html">Seasons</a>
+        <a href="work.html">Our Work</a>
+        <a href="about.html">About</a>
+        <a href="consultation.html" class="btn btn-nav">Consultation →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" data-service-detail></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Unique Home Edit</p>
+        <p>Interior design and home styling with quiet confidence.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Visit</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="seasons.html">Seasons</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="consultation.html">Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Enquire</p>
+        <ul class="contact-placeholders">
+          <li class="contact-phone"><a href="tel:+919676572260">+91 96765 72260</a></li>
+          <li class="contact-email"><a href="mailto:uniquehomeedit@gmail.com">uniquehomeedit@gmail.com</a></li>
+          <li class="contact-place">Hitech City, Hyderabad</li>
+        </ul>
+        <a class="btn" href="consultation.html">Book a consultation</a>
+      </div>
+    </div>
+    <div class="wrap footer-base">© 2026 Unique Home Edit</div>
+  </footer>
+
+  <script src="js/services-data.js"></script>
+  <script src="js/services-ui.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    UHE.ui.renderServiceDetail(document.querySelector("[data-service-detail]"));
+  </script>
+</body>
+</html>
