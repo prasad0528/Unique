@@ -11,34 +11,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/layout.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- 1. Header -->
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="index.html" class="site-logo-link" aria-label="Unique Home Edit home">
-        <img src="images/brand/uhe-logo-transparent.png" alt="Unique Home Edit" class="site-logo">
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span class="sr-only">Open menu</span>
-        <span class="menu-bars" aria-hidden="true"></span>
-      </button>
-      <nav id="site-menu" class="site-nav" aria-label="Primary">
-        <div class="menu-head">
-          <span class="menu-label">Menu</span>
-          <button class="menu-close" type="button">Close</button>
-        </div>
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="services.html">Services</a>
-        <a href="seasons.html">Seasons</a>
-        <a href="work.html">Our Work</a>
+  <div data-site-header>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="interior.html">Interior</a>
+        <a href="room-ideas.html">Room Ideas</a>
+        <a href="home-styling.html">Home Styling</a>
+        <a href="inspiration.html">Inspiration</a>
+        <a href="services.html">Our Services</a>
         <a href="about.html">About</a>
-        <a href="consultation.html" class="btn btn-nav">Consultation →</a>
+        <a href="contact.html">Contact</a>
       </nav>
-    </div>
-  </header>
+    </noscript>
+  </div>
 
   <main id="main" tabindex="-1">
     <!-- 2. Hero -->
@@ -207,39 +199,21 @@
   </main>
 
   <!-- 9. Footer -->
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <p class="footer-name">Unique Home Edit</p>
-        <p>You bring the occasion. We transform the space.</p>
-      </div>
-      <div>
-        <p class="footer-heading">Visit</p>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="seasons.html">Seasons</a></li>
-          <li><a href="work.html">Our Work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="consultation.html">Consultation</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="footer-heading">Enquire</p>
-        <ul class="contact-placeholders">
-          <li class="contact-phone"><a href="tel:+919676572260">+91 96765 72260</a></li>
-          <li class="contact-email"><a href="mailto:uniquehomeedit@gmail.com">uniquehomeedit@gmail.com</a></li>
-          <li class="contact-place">Hitech City, Hyderabad</li>
-        </ul>
-        <a class="btn" href="consultation.html">Book a consultation</a>
-      </div>
-    </div>
-    <div class="wrap footer-base">© 2026 Unique Home Edit</div>
-  </footer>
+  <div data-site-footer>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Footer">
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <span>&copy; Unique Home Edit</span>
+      </nav>
+    </noscript>
+  </div>
 
   <script src="js/services-data.js"></script>
   <script src="js/services-ui.js"></script>
+  <script src="js/submission-service.js"></script>
+  <script src="js/layout.js"></script>
   <script src="js/main.js"></script>
   <script>
     (function () {

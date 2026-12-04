@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room Ideas — Unique Home Edit</title>
+  <meta name="description" content="Room ideas from Unique Home Edit: practical starting points for living rooms, bedrooms, kitchens and everyday corners.">
+  <meta name="theme-color" content="#541C45">
+  <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div data-site-header>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="interior.html">Interior</a>
+        <a href="room-ideas.html">Room Ideas</a>
+        <a href="home-styling.html">Home Styling</a>
+        <a href="inspiration.html">Inspiration</a>
+        <a href="services.html">Our Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </noscript>
+  </div>
+
+  <main id="main" class="main-layout" tabindex="-1">
+    <noscript><p class="wrap page-container">Please enable JavaScript to view this page, or browse our <a href="services.html">services</a>.</p></noscript>
+  </main>
+
+  <div data-site-footer>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Footer">
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <span>&copy; Unique Home Edit</span>
+      </nav>
+    </noscript>
+  </div>
+
+  <script src="js/services-data.js"></script>
+  <script src="js/submission-service.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var L = UHE.layout;
+      L.render(document.getElementById("main"), [
+        L.pageTitle({
+          eyebrow: "Room ideas",
+          title: "Good rooms begin with a few clear decisions.",
+          lede: "A collection of starting points for the rooms people ask about most. Use them to find your direction before you commit to anything."
+        }),
+        L.featureSection({
+          id: "ideas-living",
+          tone: "white",
+          eyebrow: "Living rooms",
+          title: "Give the room one focal point and let everything else support it.",
+          paragraphs: [
+            "Choose a single place for the eye to rest, whether that is a wall of art, a window or a well-proportioned sofa. Keep the rug large enough for the front legs of every seat to sit on it.",
+            "Light the room in layers: a soft overhead glow, a lamp beside each seat, and one accent on something you love."
+          ],
+          image: "images/gallery/gallery-03.jpg",
+          imageAlt: "Placeholder photograph of a styled table beside a window. Not a photograph of our work.",
+          actions: L.button({ label: "Explore living room design", href: "service.html?id=living-room-design" })
+        }),
+        L.featureSection({
+          id: "ideas-bedroom",
+          tone: "light",
+          reverse: true,
+          eyebrow: "Bedrooms",
+          title: "Keep the palette quiet and the textures generous.",
+          paragraphs: [
+            "Restful bedrooms rely on two or three soft tones and a mix of textures: linen, wool, timber. Warm bedside light is kinder than a single bright fitting.",
+            "Give every surface a purpose. If a shelf or a chair is only collecting things, it can probably leave."
+          ],
+          image: "images/gallery/1.png",
+          imageAlt: "Placeholder photograph of a bedroom corner. Not a photograph of our work.",
+          actions: L.button({ label: "Explore bedroom design", href: "service.html?id=bedroom-design" })
+        }),
+        L.featureSection({
+          id: "ideas-kitchen",
+          tone: "white",
+          eyebrow: "Kitchens",
+          title: "Plan the work zones, then choose the finishes.",
+          paragraphs: [
+            "A kitchen feels easy when preparation, cooking and cleaning each have a clear place and enough clear counter beside them. Storage you can reach without bending twice is worth more than an extra cabinet.",
+            "Pick durable materials you are happy to see every day, then repeat one of them elsewhere in the home."
+          ],
+          image: "images/gallery/2.png",
+          imageAlt: "Placeholder photograph of a kitchen and dining area. Not a photograph of our work.",
+          actions: L.button({ label: "Explore kitchen design", href: "service.html?id=kitchen-design" })
+        }),
+        L.cta({
+          title: "Not sure which idea fits your home?",
+          text: "A short consultation will help you decide what to keep, change or invest in first.",
+          buttonLabel: "Book a consultation",
+          buttonHref: "consultation.html"
+        })
+      ]);
+    })();
+  </script>
+</body>
+</html>

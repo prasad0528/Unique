@@ -202,11 +202,19 @@
     }
 
     var related = global.UHE.getRelatedServices(service);
+    var crumbs = global.UHE.layout
+      ? global.UHE.layout.breadcrumbs([
+          { label: "Home", href: "index.html" },
+          { label: "Our Services", href: "services.html" },
+          { label: service.title }
+        ])
+      : "";
 
     root.innerHTML =
       '<section class="service-hero">' +
       '<div class="wrap service-hero-grid">' +
       '<div class="service-hero-copy">' +
+      crumbs +
       '<p class="eyebrow">Service</p>' +
       "<h1>" +
       escapeHtml(service.title) +

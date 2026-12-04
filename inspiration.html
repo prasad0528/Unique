@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inspiration — Unique Home Edit</title>
+  <meta name="description" content="Inspiration from Unique Home Edit: finished rooms, seasonal styling and ideas to carry into your own home.">
+  <meta name="theme-color" content="#541C45">
+  <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div data-site-header>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="interior.html">Interior</a>
+        <a href="room-ideas.html">Room Ideas</a>
+        <a href="home-styling.html">Home Styling</a>
+        <a href="inspiration.html">Inspiration</a>
+        <a href="services.html">Our Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </noscript>
+  </div>
+
+  <main id="main" class="main-layout" tabindex="-1">
+    <noscript><p class="wrap page-container">Please enable JavaScript to view this page, or browse our <a href="work.html">work</a>.</p></noscript>
+  </main>
+
+  <div data-site-footer>
+    <noscript>
+      <nav class="noscript-nav" aria-label="Footer">
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <span>&copy; Unique Home Edit</span>
+      </nav>
+    </noscript>
+  </div>
+
+  <script src="js/services-data.js"></script>
+  <script src="js/submission-service.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var L = UHE.layout;
+      L.render(document.getElementById("main"), [
+        L.pageTitle({
+          eyebrow: "Inspiration",
+          title: "Ideas worth carrying into your own home.",
+          lede: "Look through finished rooms and seasonal styling, then take the details that suit the way you live."
+        }),
+        L.featureSection({
+          id: "inspiration-work",
+          tone: "white",
+          eyebrow: "Our work",
+          title: "The feeling of a finished room.",
+          paragraphs: [
+            "Our gallery brings together styled rooms, tables and corners. The images shown today are placeholders; photographs of completed Unique Home Edit projects will replace them as they are ready.",
+            "Look for the details that repeat: the restrained palette, the layered light, the surfaces left clear."
+          ],
+          image: "images/gallery/pexels-olga-solo-84330351-10693869.jpg",
+          imageAlt: "Placeholder photograph of a styled interior. Not a photograph of our work.",
+          actions: L.button({ label: "See the gallery", href: "work.html" })
+        }),
+        L.featureSection({
+          id: "inspiration-seasons",
+          tone: "light",
+          reverse: true,
+          eyebrow: "Seasons",
+          title: "A home dressed for the moment.",
+          paragraphs: [
+            "Festivals, family gatherings and new beginnings are reasons to see a room differently. Our seasonal styling prepares the space around the occasion without changing the home itself."
+          ],
+          image: "images/gallery/pexels-vladimirsrajber-18436011.jpg",
+          imageAlt: "Placeholder photograph of a seasonally styled room. Not a photograph of our work.",
+          actions: L.button({ label: "Explore seasons", href: "seasons.html" })
+        }),
+        L.cta({
+          title: "Found something you love?",
+          text: "Bring it to a consultation and we will show you how to make it work in your rooms.",
+          buttonLabel: "Book a consultation",
+          buttonHref: "consultation.html"
+        })
+      ]);
+    })();
+  </script>
+</body>
+</html>
