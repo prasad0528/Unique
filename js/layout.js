@@ -389,8 +389,22 @@
     return (
       '<header class="uhe-header">' +
       '<div class="uhe-header-inner">' +
-      '<a href="index.html" class="site-logo-link" aria-label="Unique Home Edit home">' +
-      '<img src="images/brand/uhe-logo-transparent.png" alt="Unique Home Edit" class="site-logo"></a>' +
+      '<a href="index.html" class="site-logo-link brand-lockup" aria-label="Unique Home Edit, home">' +
+      '<span class="brand-emblem" aria-hidden="true">' +
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
+      '<path fill="#7F9278" d="M13 33c-6.2-.4-9.4 4.2-7.2 8.6 4.6-.6 7.2-4 7.2-8.6z"/>' +
+      '<path fill="#6E8468" d="M14.2 26.5c-5.4-2.6-9.6 1.2-8 6.2 4.4.4 7.6-2.2 8-6.2z"/>' +
+      '<path fill="#C7A56A" d="M43 12h6v11h-6z"/>' +
+      '<path fill="none" stroke="#C7A56A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M9 31.5 32 9l23 22.5"/>' +
+      '<path fill="none" stroke="#C7A56A" stroke-width="2.6" stroke-linejoin="round" d="M16 30.2V55h32V30.2"/>' +
+      '<circle cx="32" cy="24" r="3.1" fill="none" stroke="#C7A56A" stroke-width="1.8"/>' +
+      '<rect x="22" y="36" width="8.5" height="19" rx="1" fill="#541C45"/>' +
+      '<rect x="33.5" y="36" width="8.5" height="19" rx="1" fill="#7F9278"/>' +
+      "</svg></span>" +
+      '<span class="brand-text">' +
+      '<span class="brand-name">Unique<br>Home Edit</span>' +
+      '<span class="brand-tagline">Interiors, styling &amp; organising</span>' +
+      "</span></a>" +
       '<button class="uhe-toggle" type="button" aria-expanded="false" aria-controls="site-menu">' +
       '<span class="uhe-toggle-label">Menu</span><span class="uhe-bars" aria-hidden="true"></span></button>' +
       '<nav id="site-menu" class="uhe-nav" aria-label="Primary">' +

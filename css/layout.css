@@ -10,8 +10,9 @@
 */
 
 :root {
-  --header-h: 72px;
+  --header-h: 92px;
   --nav-break: 1100px;
+  --gold-logo: #b8923f;
 }
 
 /* ------------------------------------------------------------------ */
@@ -119,6 +120,56 @@
 
 .uhe-header .site-logo-link {
   flex-shrink: 0;
+}
+
+/* Horizontal brand lockup: emblem, then gold wordmark and burgundy tagline. */
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 186px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-emblem {
+  display: block;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+}
+
+.brand-emblem svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  min-width: 0;
+}
+
+.brand-name {
+  color: var(--gold-logo);
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+.brand-tagline {
+  color: var(--deep-plum);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
 }
 
 /* Hamburger */
@@ -335,7 +386,26 @@
 
 @media (min-width: 768px) {
   :root {
-    --header-h: 84px;
+    --header-h: 108px;
+  }
+
+  .brand-lockup {
+    width: 200px;
+    gap: 0.75rem;
+  }
+
+  .brand-emblem {
+    width: 58px;
+    height: 58px;
+    flex-basis: 58px;
+  }
+
+  .brand-name {
+    font-size: 1.2rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.72rem;
   }
 }
 
